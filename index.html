@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Qasim's Page</title>
+    
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+        }
+
+        h1 {
+            color: #1a73e8;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #5f6368;
+            font-size: 1.1rem;
+        }
+
+        button {
+            background-color: #1a73e8;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #1557b0;
+        }
+
+        #message {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #d93025;
+            min-height: 24px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Assalam-o-Alaikum!</h1>
+        <p>Mera naam <strong>Muhammad Qasim</strong> hai.</p>
+        
+        <button onclick="showSurprise()">Click Me!</button>
+        
+        <div id="message"></div>
+    </div>
+
+    <script>
+        function showSurprise() {
+            const msgBox = document.getElementById('message');
+            msgBox.innerText = "Welcome to my website, Qasim!";
+            
+            // Background color change effect
+            document.body.style.backgroundColor = "#e8f0fe";
+            
+            console.log("Button clicked by Muhammad Qasim");
+        }
+    </script>
+
+</body>
+</html>
